@@ -1,0 +1,42 @@
+{
+  "app": {
+    "title": "Comercio IA de Doble Portal",
+    "subtitle": "Espacio de inteligencia minorista"
+  },
+  "language": {
+    "label": "Idioma"
+  },
+  "portal": {
+    "label": "Portal",
+    "retailer": "Portal del Minorista",
+    "customer": "Portal del Cliente"
+  },
+  "nav": {
+    "dashboard": "Resumen del Panel",
+    "forecastStudio": "Estudio de Pronostico",
+    "inventoryRiskRadar": "Radar de Riesgo de Inventario",
+    "salesPatternLab": "Laboratorio de Patrones de Venta",
+    "promotionOptimizer": "Optimizador de Promociones",
+    "shapCenter": "Centro de Explicabilidad SHAP",
+    "alertCommandCenter": "Centro de Alertas",
+    "automationScheduler": "Programador de Automatizacion",
+    "strategySimulator": "Simulador de Estrategia"
+  },
+  "insights": {
+    "title": "Insights del Minorista"
+  },
+  "upload": {
+    "title": "Cargar Conjunto de Datos de Ventas",
+    "description": "Cargue un archivo CSV o Excel para generar pronosticos en vivo.",
+    "button": "Generar Pronostico",
+    "useDefault": "Usar Conjunto Integrado",
+    "sourceDefault": "Fuente: conjunto integrado",
+    "sourceUploaded": "Fuente: archivo cargado"
+  },
+  "shap": {
+    "featureImportance": "Importancia de Caracteristicas",
+    "plainLanguage": "Explicacion en Lenguaje Claro",
+    "summaryHeader": "Lo que dice el modelo",
+    "actionHeader": "Acciones recomendadas"
+  }
+}

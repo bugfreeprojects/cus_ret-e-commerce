@@ -1,0 +1,42 @@
+{
+  "app": {
+    "title": "ಡ್ಯುಯಲ್ ಪೋರ್ಟಲ್ ಎಐ ಕಾಮರ್ಸ್",
+    "subtitle": "ರಿಟೇಲ್ ಇಂಟೆಲಿಜೆನ್ಸ್ ಕಾರ್ಯಕ್ಷೇತ್ರ"
+  },
+  "language": {
+    "label": "ಭಾಷೆ"
+  },
+  "portal": {
+    "label": "ಪೋರ್ಟಲ್",
+    "retailer": "ರಿಟೈಲರ್ ಪೋರ್ಟಲ್",
+    "customer": "ಗ್ರಾಹಕ ಪೋರ್ಟಲ್"
+  },
+  "nav": {
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಅವಲೋಕನ",
+    "forecastStudio": "ಫೋರ್ಕಾಸ್ಟ್ ಸ್ಟುಡಿಯೋ",
+    "inventoryRiskRadar": "ಇನ್‌ವೆಂಟರಿ ರಿಸ್ಕ್ ರಡಾರ್",
+    "salesPatternLab": "ಸೇಲ್ಸ್ ಪ್ಯಾಟರ್ನ್ ಲ್ಯಾಬ್",
+    "promotionOptimizer": "ಪ್ರಮೋಶನ್ ಆಪ್ಟಿಮೈಸರ್",
+    "shapCenter": "SHAP ವಿವರಣೆ ಕೇಂದ್ರ",
+    "alertCommandCenter": "ಅಲರ್ಟ್ ಕಮಾಂಡ್ ಸೆಂಟರ್",
+    "automationScheduler": "ಆಟೊಮೇಷನ್ ಶೆಡ್ಯೂಲರ್",
+    "strategySimulator": "ಸ್ಟ್ರಾಟಜಿ ಸಿಮ್ಯುಲೇಟರ್"
+  },
+  "insights": {
+    "title": "ರಿಟೈಲರ್ ಒಳನೋಟಗಳು"
+  },
+  "upload": {
+    "title": "ಮಾರಾಟ ಡೇಟಾಸೆಟ್ ಅಪ್ಲೋಡ್ ಮಾಡಿ",
+    "description": "ಲೈವ್ ಫೋರ್ಕಾಸ್ಟ್‌ಗಾಗಿ CSV ಅಥವಾ Excel ಫೈಲ್ ಅಪ್ಲೋಡ್ ಮಾಡಿ.",
+    "button": "ಫೋರ್ಕಾಸ್ಟ್ ರಚಿಸಿ",
+    "useDefault": "ಡೀಫಾಲ್ಟ್ ಡೇಟಾಸೆಟ್ ಬಳಸಿ",
+    "sourceDefault": "ಮೂಲ: ಡೀಫಾಲ್ಟ್ ಡೇಟಾಸೆಟ್",
+    "sourceUploaded": "ಮೂಲ: ಅಪ್ಲೋಡ್ ಮಾಡಿದ ಫೈಲ್"
+  },
+  "shap": {
+    "featureImportance": "ಲಕ್ಷಣಗಳ ಮಹತ್ವ",
+    "plainLanguage": "ಸರಳ ಭಾಷೆಯ ವಿವರಣೆ",
+    "summaryHeader": "ಮಾದರಿ ಹೇಳುವುದೇನು",
+    "actionHeader": "ಶಿಫಾರಸು ಮಾಡಿದ ಕ್ರಮಗಳು"
+  }
+}

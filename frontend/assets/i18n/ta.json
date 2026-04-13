@@ -1,0 +1,42 @@
+{
+  "app": {
+    "title": "டூயல் போர்டல் ஏஐ காமர்ஸ்",
+    "subtitle": "ரீட்டெயில் நுண்ணறிவு பணிமனை"
+  },
+  "language": {
+    "label": "மொழி"
+  },
+  "portal": {
+    "label": "போர்டல்",
+    "retailer": "ரீட்டெய்லர் போர்டல்",
+    "customer": "வாடிக்கையாளர் போர்டல்"
+  },
+  "nav": {
+    "dashboard": "டாஷ்போர்டு ஒவர்வியூ",
+    "forecastStudio": "முன்கணிப்பு ஸ்டுடியோ",
+    "inventoryRiskRadar": "இருப்பு அபாய ரேடார்",
+    "salesPatternLab": "விற்பனை முறை ஆய்வு",
+    "promotionOptimizer": "ப்ரமோஷன் ஆப்டிமைசர்",
+    "shapCenter": "SHAP விளக்க மையம்",
+    "alertCommandCenter": "அலர்ட் கட்டுப்பாட்டு மையம்",
+    "automationScheduler": "ஆட்டோமேஷன் அட்டவணையாளர்",
+    "strategySimulator": "திட்டமிடல் சிமுலேட்டர்"
+  },
+  "insights": {
+    "title": "ரீட்டெய்லர் பார்வைகள்"
+  },
+  "upload": {
+    "title": "விற்பனை தரவுத்தொகுப்பை பதிவேற்றவும்",
+    "description": "நேரடி முன்கணிப்புக்காக CSV அல்லது Excel கோப்பை பதிவேற்றவும்.",
+    "button": "முன்கணிப்பு உருவாக்கவும்",
+    "useDefault": "உள்ளமைந்த தரவுத்தொகுப்பைப் பயன்படுத்தவும்",
+    "sourceDefault": "மூலம்: உள்ளமைந்த தரவுத்தொகுப்பு",
+    "sourceUploaded": "மூலம்: பதிவேற்றப்பட்ட கோப்பு"
+  },
+  "shap": {
+    "featureImportance": "அம்ச முக்கியத்துவம்",
+    "plainLanguage": "எளிய மொழி விளக்கம்",
+    "summaryHeader": "மாதிரி கூறுவது",
+    "actionHeader": "பரிந்துரைக்கப்பட்ட நடவடிக்கைகள்"
+  }
+}

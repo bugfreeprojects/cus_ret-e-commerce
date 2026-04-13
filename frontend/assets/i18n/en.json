@@ -1,0 +1,324 @@
+{
+  "app": {
+    "title": "Dual Portal AI Commerce",
+    "subtitle": "Retail intelligence workspace",
+    "customerSubtitle": "Unified shopping workspace"
+  },
+  "portal": {
+    "label": "Portal",
+    "retailer": "Retailer Portal",
+    "customer": "Customer Portal",
+    "customerPendingTitle": "Customer portal arrives in Phase 2",
+    "customerPendingBody": "Switch back to Retailer Portal to access forecasting modules."
+  },
+  "language": {
+    "label": "Language"
+  },
+  "auth": {
+    "brand": {
+      "eyebrow": "Secure dual-portal workspace",
+      "title": "One login experience for intelligent retail and marketplace operations.",
+      "subtitle": "Sign in as a retailer to access forecasting intelligence, or register as a customer to compare sellers and shop inside the same secure application.",
+      "stageRetailer": "Retailer Command",
+      "stageRetailerTitle": "Forecast live demand",
+      "stageRetailerBody": "Use AI alerts, SHAP insights, and inventory simulation.",
+      "stageCustomer": "Customer Mode",
+      "stageCustomerTitle": "Compare sellers instantly",
+      "stageCustomerBody": "One listing, many sellers, faster decisions.",
+      "metricOneLabel": "Portal routing",
+      "metricOneValue": "Role based",
+      "metricTwoLabel": "Session model",
+      "metricTwoValue": "Token verified",
+      "featureOneTitle": "Role-aware access",
+      "featureOneBody": "Each account lands in the correct portal with customer and retailer journeys separated cleanly.",
+      "featureTwoTitle": "Protected sessions",
+      "featureTwoBody": "Authentication uses Supabase Auth, validated tokens, and session-scoped storage in the browser.",
+      "featureThreeTitle": "Production-minded design",
+      "featureThreeBody": "Registration collects only the fields needed for secure onboarding: full name, email, password, and role."
+    },
+    "header": {
+      "eyebrow": "Welcome back",
+      "title": "Access your portal",
+      "subtitle": "Sign in once and land directly in the experience that matches your role."
+    },
+    "form": {
+      "trustOne": "Supabase Auth",
+      "trustTwo": "Role-aware access",
+      "trustThree": "Session-scoped tokens"
+    },
+    "tabs": {
+      "login": "Log In",
+      "register": "Register"
+    },
+    "roles": {
+      "customer": "Customer",
+      "retailer": "Retailer",
+      "customerEyebrow": "Customer portal",
+      "customerTitle": "Marketplace entry",
+      "customerBody": "Browse unified products, compare sellers, and move into checkout faster.",
+      "retailerEyebrow": "Retailer portal",
+      "retailerTitle": "Forecasting workspace",
+      "retailerBody": "Access forecasts, SHAP explanations, alerts, and inventory intelligence."
+    },
+    "login": {
+      "email": "Email",
+      "password": "Password",
+      "submit": "Log In Securely",
+      "helper": "Use the same credentials you created in Supabase Auth. The app will route you to the correct portal automatically."
+    },
+    "register": {
+      "fullName": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "roleLabel": "Register as",
+      "submit": "Create Account",
+      "helper": "Retailer accounts open the forecasting workspace. Customer accounts open the marketplace experience."
+    },
+    "logout": "Sign Out",
+    "status": {
+      "loading": "Checking your session...",
+      "configMissing": "Supabase public configuration is missing. Add your Supabase URL and anon key in backend environment settings.",
+      "loginSuccess": "Login successful. Redirecting to your portal...",
+      "loginFailed": "Unable to sign in. Check your email and password.",
+      "loginMaybeUnverified": "Login failed. If you just registered, confirm your email first in Supabase or disable email confirmation for local testing.",
+      "registerSuccess": "Registration successful. If email confirmation is enabled, verify your inbox before signing in.",
+      "registerNeedsVerification": "Your account was created. Please confirm your email before continuing.",
+      "registerFailed": "Registration failed. Check the details and try again.",
+      "passwordMismatch": "Passwords do not match.",
+      "passwordWeak": "Use at least 8 characters with uppercase, lowercase, number, and special character.",
+      "nameRequired": "Enter your full name.",
+      "roleRequired": "Choose whether this account is for a customer or retailer.",
+      "sessionFailed": "The current session could not be verified. Please log in again.",
+      "loggedOut": "You have been signed out safely."
+    }
+  },
+  "nav": {
+    "dashboard": "Dashboard Overview",
+    "forecastStudio": "Forecast Studio",
+    "inventoryRiskRadar": "Inventory Risk Radar",
+    "salesPatternLab": "Sales Pattern Lab",
+    "promotionOptimizer": "Promotion Optimizer",
+    "shapCenter": "SHAP Explainability Center",
+    "alertCommandCenter": "Alert Command Center",
+    "automationScheduler": "Automation Scheduler",
+    "strategySimulator": "Strategy Simulator"
+  },
+  "customer": {
+    "nav": {
+      "home": "Home",
+      "listing": "Products",
+      "detail": "Product Detail",
+      "cart": "Cart",
+      "checkout": "Checkout"
+    },
+    "home": {
+      "eyebrow": "Smart marketplace",
+      "title": "Find one product, compare every seller, and buy with clarity.",
+      "subtitle": "Search once, compare seller value instantly, and move to checkout faster.",
+      "searchPlaceholder": "Search for earbuds, shoes, watches...",
+      "searchButton": "Search",
+      "heroCardTitle": "Why this marketplace is different",
+      "compareBadge": "Compare sellers",
+      "fastDeliveryBadge": "Fast delivery picks",
+      "curatedBadge": "Curated deal discovery",
+      "highlightOne": "One product card shows every seller, so customers avoid duplicate listings.",
+      "highlightTwo": "Comparison happens in one place with price, delivery, rating, and stock.",
+      "highlightThree": "Best-value and fastest-delivery suggestions reduce decision time.",
+      "noDuplicates": "No duplicate product clutter",
+      "singleComparison": "Single-screen seller comparison",
+      "decisionSpeed": "Faster purchase decisions",
+      "browseByCategory": "Browse by Category",
+      "categorySubtitle": "Explore one catalog with grouped products and multiple sellers inside each listing.",
+      "heroStatProducts": "Unified products",
+      "heroStatSellers": "Active sellers",
+      "heroStatBestPrice": "Best starting price",
+      "catalogProducts": "products",
+      "catalogSellers": "sellers",
+      "trending": "Trending Products",
+      "deals": "Featured Deals",
+      "quickAdd": "Quick Add"
+    },
+    "listing": {
+      "title": "Product Listing",
+      "subtitle": "Unified listing keeps one product card for all sellers.",
+      "viewProduct": "Compare Sellers",
+      "quickAdd": "Add Best Seller",
+      "productsFound": "products found",
+      "allCategories": "All",
+      "empty": "No products matched your search. Try a broader keyword.",
+      "sellersAvailable": "sellers available",
+      "sellerCountBadge": "sellers",
+      "fastest": "Fastest"
+    },
+    "detail": {
+      "title": "Product Detail",
+      "subtitle": "Compare sellers, then choose the one that fits your priority.",
+      "recommendationTitle": "AI Seller Recommendation",
+      "sellerTable": "Seller Comparison",
+      "columns": {
+        "seller": "Seller Name",
+        "price": "Price",
+        "delivery": "Delivery Time",
+        "rating": "Rating",
+        "stock": "Stock",
+        "action": "Action"
+      },
+      "bestValue": "Best Value Seller",
+      "bestValueNote": "Balanced on price, rating, and delivery speed.",
+      "fastestDelivery": "Fastest Delivery Seller",
+      "fastestDeliveryNote": "Best option if delivery speed matters most.",
+      "days": "days",
+      "lowestPrice": "Lowest price",
+      "fastest": "Fastest delivery",
+      "highestRating": "Highest rating",
+      "addToCart": "Add to Cart",
+      "sellersAvailable": "sellers available"
+    },
+    "cart": {
+      "title": "Cart",
+      "subtitle": "Update quantities, remove items, and review totals before checkout.",
+      "summary": "Order Summary",
+      "items": "Items",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping",
+      "total": "Total",
+      "secureNote": "Seller-level pricing stays visible in the cart so customers keep their comparison context until checkout.",
+      "checkout": "Continue to Checkout",
+      "empty": "Your cart is empty. Add a product from the marketplace.",
+      "remove": "Remove"
+    },
+    "checkout": {
+      "title": "Checkout",
+      "subtitle": "Review your order and enter delivery information.",
+      "addressTitle": "Delivery Address",
+      "name": "Full Name",
+      "email": "Email",
+      "address": "Address",
+      "city": "City",
+      "postalCode": "Postal Code",
+      "paymentButton": "Proceed to Payment",
+      "orderSummary": "Order Summary",
+      "secureCheckout": "Checkout-ready flow",
+      "deliveryAware": "Delivery-aware seller selection",
+      "paymentNote": "Secure payment integration is being connected to the backend checkout flow.",
+      "empty": "Add items to the cart before checkout.",
+      "success": "Order details captured. Payment flow will connect in the next phase."
+    }
+  },
+  "page": {
+    "dashboard": {
+      "title": "Dashboard Overview"
+    },
+    "forecastStudio": {
+      "title": "Forecast Studio"
+    },
+    "inventoryRiskRadar": {
+      "title": "Inventory Risk Radar"
+    },
+    "salesPatternLab": {
+      "title": "Sales Pattern Lab"
+    },
+    "promotionOptimizer": {
+      "title": "Promotion Optimizer"
+    },
+    "shapCenter": {
+      "title": "SHAP Explainability Center"
+    },
+    "alertCenter": {
+      "title": "Alert Command Center"
+    },
+    "automationScheduler": {
+      "title": "Automation Scheduler"
+    },
+    "strategySimulator": {
+      "title": "Strategy Simulator"
+    }
+  },
+  "metrics": {
+    "totalProducts": "Total Products",
+    "predictedDemand": "Predicted Demand",
+    "understockAlerts": "Understock Alerts",
+    "overstockAlerts": "Overstock Alerts"
+  },
+  "charts": {
+    "actualVsPredicted": "Actual vs Predicted Sales",
+    "inventoryRisk": "Inventory Risk Visualization"
+  },
+  "forecast": {
+    "dateRange": "Date Range (days)",
+    "includePromotion": "Include Promotion Effect",
+    "includeHolidays": "Include Holidays",
+    "update": "Update Forecast",
+    "updatedPrediction": "Updated Prediction"
+  },
+  "risk": {
+    "stockVsDemand": "Stock vs Predicted Demand",
+    "alertSummary": "Risk Alert Summary"
+  },
+  "sales": {
+    "weekday": "Sales by Weekday",
+    "month": "Sales by Month"
+  },
+  "promotion": {
+    "recommendations": "Recommendations"
+  },
+  "insights": {
+    "title": "Retailer Insights"
+  },
+  "shap": {
+    "featureImportance": "Feature Importance",
+    "plainLanguage": "Plain-Language Explanation",
+    "plainLanguageDesc": "How to interpret drivers and what to do next.",
+    "summaryHeader": "What the model is saying",
+    "actionHeader": "Recommended actions"
+  },
+  "alerts": {
+    "current": "Current Inventory Alerts",
+    "product": "Product",
+    "type": "Type",
+    "severity": "Severity",
+    "message": "Message"
+  },
+  "scheduler": {
+    "forecastSchedule": "Forecast Schedule",
+    "nextRun": "Next Run Time"
+  },
+  "sim": {
+    "promotionLevel": "Promotion Intensity (%)",
+    "inventoryLevel": "Inventory Level",
+    "seasonality": "Seasonality",
+    "seasonalityLow": "Low",
+    "seasonalityNormal": "Normal",
+    "seasonalityPeak": "Peak",
+    "run": "Run Simulation",
+    "output": "Simulation Output",
+    "predictedDemand": "Predicted demand:",
+    "predictedDemandLabel": "Predicted Demand",
+    "overstockBy": "Overstock by",
+    "understockBy": "Understock by",
+    "projectedRevenue": "Projected revenue:"
+  },
+  "upload": {
+    "title": "Upload Sales Dataset",
+    "description": "Upload CSV or Excel to generate live forecasts.",
+    "fileLabel": "CSV/XLSX File",
+    "horizonLabel": "Forecast Horizon (days)",
+    "button": "Generate Forecast",
+    "useDefault": "Use Built-in Dataset",
+    "sourceDefault": "Source: Built-in dataset",
+    "sourceUploaded": "Source: Uploaded file",
+    "columnsHint": "Expected columns: date, sales, stock, promotion, holiday, product(optional).",
+    "noDataHint": "No insights available yet.",
+    "statusReady": "Ready. Forecast will use the built-in dataset until you upload your own file.",
+    "statusLoadingDefault": "Loading built-in dataset forecast...",
+    "statusDefaultLoaded": "Built-in dataset forecast loaded successfully.",
+    "statusDefaultSwitchSuccess": "Switched to built-in dataset and regenerated forecast.",
+    "statusDefaultFailed": "Unable to generate forecast from built-in dataset.",
+    "statusUploading": "Processing dataset and generating forecasts...",
+    "statusSuccess": "Forecast generated successfully from uploaded file.",
+    "statusFailed": "Unable to generate forecast. Check your file and try again.",
+    "statusNeedFile": "Please select a CSV or Excel file.",
+    "statusInvalidType": "Invalid file type. Only .csv, .xlsx, .xls are allowed."
+  }
+}

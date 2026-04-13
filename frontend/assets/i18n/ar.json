@@ -1,0 +1,42 @@
+{
+  "app": {
+    "title": "منصة تجارة ذكية ثنائية البوابة",
+    "subtitle": "مساحة ذكاء تجزئة"
+  },
+  "language": {
+    "label": "اللغة"
+  },
+  "portal": {
+    "label": "البوابة",
+    "retailer": "بوابة التاجر",
+    "customer": "بوابة العميل"
+  },
+  "nav": {
+    "dashboard": "نظرة عامة على لوحة التحكم",
+    "forecastStudio": "استوديو التنبؤ",
+    "inventoryRiskRadar": "رادار مخاطر المخزون",
+    "salesPatternLab": "مختبر أنماط المبيعات",
+    "promotionOptimizer": "محسن العروض",
+    "shapCenter": "مركز تفسير SHAP",
+    "alertCommandCenter": "مركز التنبيهات",
+    "automationScheduler": "مجدول الأتمتة",
+    "strategySimulator": "محاكي الاستراتيجية"
+  },
+  "insights": {
+    "title": "رؤى التاجر"
+  },
+  "upload": {
+    "title": "رفع مجموعة بيانات المبيعات",
+    "description": "ارفع ملف CSV أو Excel لإنشاء توقعات مباشرة.",
+    "button": "إنشاء التوقع",
+    "useDefault": "استخدام البيانات المدمجة",
+    "sourceDefault": "المصدر: البيانات المدمجة",
+    "sourceUploaded": "المصدر: الملف المرفوع"
+  },
+  "shap": {
+    "featureImportance": "أهمية الخصائص",
+    "plainLanguage": "شرح بلغة بسيطة",
+    "summaryHeader": "ماذا يقول النموذج",
+    "actionHeader": "الإجراءات المقترحة"
+  }
+}

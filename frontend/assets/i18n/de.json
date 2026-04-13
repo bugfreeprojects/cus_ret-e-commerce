@@ -1,0 +1,42 @@
+{
+  "app": {
+    "title": "Dual-Portal KI-Commerce",
+    "subtitle": "Retail-Intelligence Arbeitsbereich"
+  },
+  "language": {
+    "label": "Sprache"
+  },
+  "portal": {
+    "label": "Portal",
+    "retailer": "Haendler-Portal",
+    "customer": "Kunden-Portal"
+  },
+  "nav": {
+    "dashboard": "Dashboard Uebersicht",
+    "forecastStudio": "Forecast Studio",
+    "inventoryRiskRadar": "Inventarrisiko Radar",
+    "salesPatternLab": "Verkaufsmuster Labor",
+    "promotionOptimizer": "Promotion Optimierer",
+    "shapCenter": "SHAP Erklaerungszentrum",
+    "alertCommandCenter": "Alarmzentrale",
+    "automationScheduler": "Automatisierungsplaner",
+    "strategySimulator": "Strategie Simulator"
+  },
+  "insights": {
+    "title": "Haendler-Insights"
+  },
+  "upload": {
+    "title": "Verkaufsdatensatz Hochladen",
+    "description": "Laden Sie eine CSV- oder Excel-Datei fuer Live-Prognosen hoch.",
+    "button": "Prognose Erstellen",
+    "useDefault": "Integrierten Datensatz Nutzen",
+    "sourceDefault": "Quelle: integrierter Datensatz",
+    "sourceUploaded": "Quelle: hochgeladene Datei"
+  },
+  "shap": {
+    "featureImportance": "Merkmalswichtigkeit",
+    "plainLanguage": "Einfache Erklaerung",
+    "summaryHeader": "Was das Modell sagt",
+    "actionHeader": "Empfohlene Aktionen"
+  }
+}

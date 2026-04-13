@@ -1,0 +1,142 @@
+{
+  "app": {
+    "title": "ड्यूल पोर्टल एआई कॉमर्स",
+    "subtitle": "रिटेल इंटेलिजेंस कार्यक्षेत्र"
+  },
+  "portal": {
+    "label": "पोर्टल",
+    "retailer": "रिटेलर पोर्टल",
+    "customer": "कस्टमर पोर्टल",
+    "customerPendingTitle": "कस्टमर पोर्टल फेज 2 में आएगा",
+    "customerPendingBody": "फोरकास्टिंग मॉड्यूल देखने के लिए रिटेलर पोर्टल पर लौटें।"
+  },
+  "language": {
+    "label": "भाषा"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड ओवरव्यू",
+    "forecastStudio": "फोरकास्ट स्टूडियो",
+    "inventoryRiskRadar": "इन्वेंटरी रिस्क रडार",
+    "salesPatternLab": "सेल्स पैटर्न लैब",
+    "promotionOptimizer": "प्रमोशन ऑप्टिमाइज़र",
+    "shapCenter": "SHAP एक्सप्लेनेबिलिटी सेंटर",
+    "alertCommandCenter": "अलर्ट कमांड सेंटर",
+    "automationScheduler": "ऑटोमेशन शेड्यूलर",
+    "strategySimulator": "स्ट्रैटेजी सिम्युलेटर"
+  },
+  "page": {
+    "dashboard": {
+      "title": "डैशबोर्ड ओवरव्यू"
+    },
+    "forecastStudio": {
+      "title": "फोरकास्ट स्टूडियो"
+    },
+    "inventoryRiskRadar": {
+      "title": "इन्वेंटरी रिस्क रडार"
+    },
+    "salesPatternLab": {
+      "title": "सेल्स पैटर्न लैब"
+    },
+    "promotionOptimizer": {
+      "title": "प्रमोशन ऑप्टिमाइज़र"
+    },
+    "shapCenter": {
+      "title": "SHAP एक्सप्लेनेबिलिटी सेंटर"
+    },
+    "alertCenter": {
+      "title": "अलर्ट कमांड सेंटर"
+    },
+    "automationScheduler": {
+      "title": "ऑटोमेशन शेड्यूलर"
+    },
+    "strategySimulator": {
+      "title": "स्ट्रैटेजी सिम्युलेटर"
+    }
+  },
+  "metrics": {
+    "totalProducts": "कुल उत्पाद",
+    "predictedDemand": "पूर्वानुमानित मांग",
+    "understockAlerts": "अंडरस्टॉक अलर्ट",
+    "overstockAlerts": "ओवरस्टॉक अलर्ट"
+  },
+  "charts": {
+    "actualVsPredicted": "वास्तविक बनाम पूर्वानुमानित बिक्री",
+    "inventoryRisk": "इन्वेंटरी रिस्क विज़ुअलाइजेशन"
+  },
+  "forecast": {
+    "dateRange": "तारीख सीमा (दिन)",
+    "includePromotion": "प्रमोशन प्रभाव शामिल करें",
+    "includeHolidays": "छुट्टियां शामिल करें",
+    "update": "फोरकास्ट अपडेट करें",
+    "updatedPrediction": "अपडेटेड प्रेडिक्शन"
+  },
+  "risk": {
+    "stockVsDemand": "स्टॉक बनाम पूर्वानुमानित मांग",
+    "alertSummary": "रिस्क अलर्ट सारांश"
+  },
+  "sales": {
+    "weekday": "सप्ताह के दिन के अनुसार बिक्री",
+    "month": "महीने के अनुसार बिक्री"
+  },
+  "promotion": {
+    "recommendations": "सिफारिशें"
+  },
+  "insights": {
+    "title": "रिटेलर इनसाइट्स"
+  },
+  "shap": {
+    "featureImportance": "फीचर महत्व",
+    "plainLanguage": "सरल भाषा में व्याख्या",
+    "plainLanguageDesc": "ड्राइवर क्या बता रहे हैं और अगला कदम क्या होना चाहिए।",
+    "summaryHeader": "मॉडल क्या कह रहा है",
+    "actionHeader": "सुझाए गए कदम"
+  },
+  "alerts": {
+    "current": "वर्तमान इन्वेंटरी अलर्ट",
+    "product": "उत्पाद",
+    "type": "प्रकार",
+    "severity": "गंभीरता",
+    "message": "संदेश"
+  },
+  "scheduler": {
+    "forecastSchedule": "फोरकास्ट शेड्यूल",
+    "nextRun": "अगला रन समय"
+  },
+  "sim": {
+    "promotionLevel": "प्रमोशन तीव्रता (%)",
+    "inventoryLevel": "इन्वेंटरी स्तर",
+    "seasonality": "मौसमी प्रभाव",
+    "seasonalityLow": "कम",
+    "seasonalityNormal": "सामान्य",
+    "seasonalityPeak": "उच्च",
+    "run": "सिम्युलेशन चलाएं",
+    "output": "सिम्युलेशन आउटपुट",
+    "predictedDemand": "पूर्वानुमानित मांग:",
+    "predictedDemandLabel": "पूर्वानुमानित मांग",
+    "overstockBy": "ओवरस्टॉक",
+    "understockBy": "अंडरस्टॉक",
+    "projectedRevenue": "अनुमानित राजस्व:"
+  },
+  "upload": {
+    "title": "सेल्स डेटासेट अपलोड करें",
+    "description": "लाइव फोरकास्ट बनाने के लिए CSV या Excel अपलोड करें।",
+    "fileLabel": "CSV/XLSX फाइल",
+    "horizonLabel": "फोरकास्ट अवधि (दिन)",
+    "button": "फोरकास्ट जनरेट करें",
+    "useDefault": "बिल्ट-इन डेटासेट उपयोग करें",
+    "sourceDefault": "स्रोत: बिल्ट-इन डेटासेट",
+    "sourceUploaded": "स्रोत: अपलोड की गई फाइल",
+    "columnsHint": "अपेक्षित कॉलम: date, sales, stock, promotion, holiday, product(optional)।",
+    "noDataHint": "अभी कोई इनसाइट उपलब्ध नहीं है।",
+    "statusReady": "तैयार। जब तक आप फाइल अपलोड नहीं करते, बिल्ट-इन डेटासेट से फोरकास्ट चलेगा।",
+    "statusLoadingDefault": "बिल्ट-इन डेटासेट फोरकास्ट लोड हो रहा है...",
+    "statusDefaultLoaded": "बिल्ट-इन डेटासेट फोरकास्ट सफलतापूर्वक लोड हो गया।",
+    "statusDefaultSwitchSuccess": "बिल्ट-इन डेटासेट पर स्विच करके फोरकास्ट दोबारा बनाया गया।",
+    "statusDefaultFailed": "बिल्ट-इन डेटासेट से फोरकास्ट नहीं बन सका।",
+    "statusUploading": "डेटासेट प्रोसेस हो रहा है और फोरकास्ट बन रहा है...",
+    "statusSuccess": "अपलोड की गई फाइल से फोरकास्ट सफलतापूर्वक बन गया।",
+    "statusFailed": "फोरकास्ट नहीं बन सका। फाइल जांचें और दोबारा प्रयास करें।",
+    "statusNeedFile": "कृपया CSV या Excel फाइल चुनें।",
+    "statusInvalidType": "अमान्य फाइल प्रकार। केवल .csv, .xlsx, .xls अनुमति है।"
+  }
+}

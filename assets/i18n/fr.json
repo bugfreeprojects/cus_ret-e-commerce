@@ -1,0 +1,42 @@
+{
+  "app": {
+    "title": "Commerce IA a Double Portail",
+    "subtitle": "Espace d'intelligence retail"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "portal": {
+    "label": "Portail",
+    "retailer": "Portail Retailer",
+    "customer": "Portail Client"
+  },
+  "nav": {
+    "dashboard": "Vue d'Ensemble",
+    "forecastStudio": "Studio de Prevision",
+    "inventoryRiskRadar": "Radar de Risque de Stock",
+    "salesPatternLab": "Laboratoire des Ventes",
+    "promotionOptimizer": "Optimiseur de Promotion",
+    "shapCenter": "Centre d'Explicabilite SHAP",
+    "alertCommandCenter": "Centre d'Alerte",
+    "automationScheduler": "Planificateur d'Automatisation",
+    "strategySimulator": "Simulateur de Strategie"
+  },
+  "insights": {
+    "title": "Insights Retailer"
+  },
+  "upload": {
+    "title": "Televerser le Jeu de Donnees",
+    "description": "Televersez un fichier CSV ou Excel pour generer des previsions en direct.",
+    "button": "Generer la Prevision",
+    "useDefault": "Utiliser le Jeu Integre",
+    "sourceDefault": "Source : jeu integre",
+    "sourceUploaded": "Source : fichier televerse"
+  },
+  "shap": {
+    "featureImportance": "Importance des Variables",
+    "plainLanguage": "Explication en Langage Simple",
+    "summaryHeader": "Ce que dit le modele",
+    "actionHeader": "Actions recommandees"
+  }
+}

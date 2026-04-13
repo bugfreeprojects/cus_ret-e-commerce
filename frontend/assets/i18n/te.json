@@ -1,0 +1,142 @@
+{
+  "app": {
+    "title": "డ్యుయల్ పోర్టల్ AI కామర్స్",
+    "subtitle": "రిటైల్ ఇంటెలిజెన్స్ వర్క్‌స్పేస్"
+  },
+  "portal": {
+    "label": "పోర్టల్",
+    "retailer": "రిటైలర్ పోర్టల్",
+    "customer": "కస్టమర్ పోర్టల్",
+    "customerPendingTitle": "కస్టమర్ పోర్టల్ ఫేజ్ 2లో వస్తుంది",
+    "customerPendingBody": "ఫోర్‌కాస్టింగ్ మాడ్యూల్స్ కోసం రిటైలర్ పోర్టల్‌కి మళ్లీ మారండి."
+  },
+  "language": {
+    "label": "భాష"
+  },
+  "nav": {
+    "dashboard": "డ్యాష్‌బోర్డ్ ఓవర్వ్యూ",
+    "forecastStudio": "ఫోర్‌కాస్ట్ స్టూడియో",
+    "inventoryRiskRadar": "ఇన్వెంటరీ రిస్క్ రాడార్",
+    "salesPatternLab": "సేల్స్ ప్యాటర్న్ ల్యాబ్",
+    "promotionOptimizer": "ప్రమోషన్ ఆప్టిమైజర్",
+    "shapCenter": "SHAP ఎక్స్‌ప్లైనబిలిటీ సెంటర్",
+    "alertCommandCenter": "అలర్ట్ కమాండ్ సెంటర్",
+    "automationScheduler": "ఆటోమేషన్ షెడ్యూలర్",
+    "strategySimulator": "స్ట్రాటజీ సిమ్యులేటర్"
+  },
+  "page": {
+    "dashboard": {
+      "title": "డ్యాష్‌బోర్డ్ ఓవర్వ్యూ"
+    },
+    "forecastStudio": {
+      "title": "ఫోర్‌కాస్ట్ స్టూడియో"
+    },
+    "inventoryRiskRadar": {
+      "title": "ఇన్వెంటరీ రిస్క్ రాడార్"
+    },
+    "salesPatternLab": {
+      "title": "సేల్స్ ప్యాటర్న్ ల్యాబ్"
+    },
+    "promotionOptimizer": {
+      "title": "ప్రమోషన్ ఆప్టిమైజర్"
+    },
+    "shapCenter": {
+      "title": "SHAP ఎక్స్‌ప్లైనబిలిటీ సెంటర్"
+    },
+    "alertCenter": {
+      "title": "అలర్ట్ కమాండ్ సెంటర్"
+    },
+    "automationScheduler": {
+      "title": "ఆటోమేషన్ షెడ్యూలర్"
+    },
+    "strategySimulator": {
+      "title": "స్ట్రాటజీ సిమ్యులేటర్"
+    }
+  },
+  "metrics": {
+    "totalProducts": "మొత్తం ఉత్పత్తులు",
+    "predictedDemand": "అంచనా డిమాండ్",
+    "understockAlerts": "అండర్‌స్టాక్ అలర్ట్స్",
+    "overstockAlerts": "ఓవర్‌స్టాక్ అలర్ట్స్"
+  },
+  "charts": {
+    "actualVsPredicted": "వాస్తవ vs అంచనా అమ్మకాలు",
+    "inventoryRisk": "ఇన్వెంటరీ రిస్క్ విజువలైజేషన్"
+  },
+  "forecast": {
+    "dateRange": "తేదీ పరిధి (రోజులు)",
+    "includePromotion": "ప్రమోషన్ ప్రభావం చేర్చండి",
+    "includeHolidays": "సెలవులు చేర్చండి",
+    "update": "ఫోర్‌కాస్ట్ నవీకరించండి",
+    "updatedPrediction": "నవీకరించిన అంచనా"
+  },
+  "risk": {
+    "stockVsDemand": "స్టాక్ vs అంచనా డిమాండ్",
+    "alertSummary": "రిస్క్ అలర్ట్ సారాంశం"
+  },
+  "sales": {
+    "weekday": "వారంలోని రోజు వారీ అమ్మకాలు",
+    "month": "నెల వారీ అమ్మకాలు"
+  },
+  "promotion": {
+    "recommendations": "సిఫార్సులు"
+  },
+  "insights": {
+    "title": "రిటైలర్ ఇన్‌సైట్స్"
+  },
+  "shap": {
+    "featureImportance": "ఫీచర్ ప్రాముఖ్యత",
+    "plainLanguage": "సరళమైన భాషలో వివరణ",
+    "plainLanguageDesc": "డ్రైవర్స్ ఏమి చెబుతున్నాయి, తరువాత ఏ చర్యలు తీసుకోవాలి.",
+    "summaryHeader": "మోడల్ చెబుతున్న విషయం",
+    "actionHeader": "సిఫార్సు చేసిన చర్యలు"
+  },
+  "alerts": {
+    "current": "ప్రస్తుత ఇన్వెంటరీ అలర్ట్స్",
+    "product": "ఉత్పత్తి",
+    "type": "రకం",
+    "severity": "తీవ్రత",
+    "message": "సందేశం"
+  },
+  "scheduler": {
+    "forecastSchedule": "ఫోర్‌కాస్ట్ షెడ్యూల్",
+    "nextRun": "తదుపరి రన్ సమయం"
+  },
+  "sim": {
+    "promotionLevel": "ప్రమోషన్ తీవ్రత (%)",
+    "inventoryLevel": "ఇన్వెంటరీ స్థాయి",
+    "seasonality": "సీజనాలిటీ",
+    "seasonalityLow": "తక్కువ",
+    "seasonalityNormal": "సాధారణ",
+    "seasonalityPeak": "పీక్",
+    "run": "సిమ్యులేషన్ అమలు చేయండి",
+    "output": "సిమ్యులేషన్ అవుట్‌పుట్",
+    "predictedDemand": "అంచనా డిమాండ్:",
+    "predictedDemandLabel": "అంచనా డిమాండ్",
+    "overstockBy": "ఓవర్‌స్టాక్",
+    "understockBy": "అండర్‌స్టాక్",
+    "projectedRevenue": "అంచనా ఆదాయం:"
+  },
+  "upload": {
+    "title": "సేల్స్ డేటాసెట్ అప్లోడ్ చేయండి",
+    "description": "లైవ్ ఫోర్‌కాస్ట్‌ల కోసం CSV లేదా Excel ఫైల్‌ను అప్లోడ్ చేయండి.",
+    "fileLabel": "CSV/XLSX ఫైల్",
+    "horizonLabel": "ఫోర్‌కాస్ట్ వ్యవధి (రోజులు)",
+    "button": "ఫోర్‌కాస్ట్ రూపొందించండి",
+    "useDefault": "బిల్ట్-ఇన్ డేటాసెట్ ఉపయోగించండి",
+    "sourceDefault": "మూలం: బిల్ట్-ఇన్ డేటాసెట్",
+    "sourceUploaded": "మూలం: అప్లోడ్ చేసిన ఫైల్",
+    "columnsHint": "అవసరమైన కాలమ్స్: date, sales, stock, promotion, holiday, product(optional).",
+    "noDataHint": "ఇంకా విశ్లేషణా పాయింట్లు అందుబాటులో లేవు.",
+    "statusReady": "సిద్ధంగా ఉంది. మీరు ఫైల్ అప్లోడ్ చేసే వరకు బిల్ట్-ఇన్ డేటాసెట్‌తో ఫోర్‌కాస్ట్ పనిచేస్తుంది.",
+    "statusLoadingDefault": "బిల్ట్-ఇన్ డేటాసెట్ ఫోర్‌కాస్ట్ లోడ్ అవుతోంది...",
+    "statusDefaultLoaded": "బిల్ట్-ఇన్ డేటాసెట్ ఫోర్‌కాస్ట్ విజయవంతంగా లోడ్ అయింది.",
+    "statusDefaultSwitchSuccess": "బిల్ట్-ఇన్ డేటాసెట్‌కు మారి ఫోర్‌కాస్ట్ మళ్లీ రూపొందించబడింది.",
+    "statusDefaultFailed": "బిల్ట్-ఇన్ డేటాసెట్‌తో ఫోర్‌కాస్ట్ రూపొందించలేకపోయాం.",
+    "statusUploading": "డేటాసెట్ ప్రాసెస్ అవుతోంది, ఫోర్‌కాస్ట్‌లు రూపొందుతున్నాయి...",
+    "statusSuccess": "అప్లోడ్ చేసిన ఫైల్‌తో ఫోర్‌కాస్ట్ విజయవంతంగా రూపొందింది.",
+    "statusFailed": "ఫోర్‌కాస్ట్ రూపొందించలేకపోయాం. ఫైల్‌ని తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.",
+    "statusNeedFile": "దయచేసి CSV లేదా Excel ఫైల్‌ను ఎంచుకోండి.",
+    "statusInvalidType": "చెల్లని ఫైల్ రకం. .csv, .xlsx, .xls మాత్రమే అనుమతించబడతాయి."
+  }
+}

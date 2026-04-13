@@ -1,0 +1,42 @@
+{
+  "app": {
+    "title": "ডুয়াল পোর্টাল এআই কমার্স",
+    "subtitle": "রিটেইল ইন্টেলিজেন্স ওয়ার্কস্পেস"
+  },
+  "language": {
+    "label": "ভাষা"
+  },
+  "portal": {
+    "label": "পোর্টাল",
+    "retailer": "রিটেইলার পোর্টাল",
+    "customer": "কাস্টমার পোর্টাল"
+  },
+  "nav": {
+    "dashboard": "ড্যাশবোর্ড ওভারভিউ",
+    "forecastStudio": "ফোরকাস্ট স্টুডিও",
+    "inventoryRiskRadar": "ইনভেন্টরি রিস্ক রাডার",
+    "salesPatternLab": "সেলস প্যাটার্ন ল্যাব",
+    "promotionOptimizer": "প্রমোশন অপ্টিমাইজার",
+    "shapCenter": "SHAP ব্যাখ্যা কেন্দ্র",
+    "alertCommandCenter": "অ্যালার্ট কমান্ড সেন্টার",
+    "automationScheduler": "অটোমেশন শিডিউলার",
+    "strategySimulator": "স্ট্র্যাটেজি সিমুলেটর"
+  },
+  "insights": {
+    "title": "রিটেইলার ইনসাইটস"
+  },
+  "upload": {
+    "title": "সেলস ডেটাসেট আপলোড করুন",
+    "description": "লাইভ ফোরকাস্টের জন্য CSV বা Excel ফাইল আপলোড করুন।",
+    "button": "ফোরকাস্ট তৈরি করুন",
+    "useDefault": "বিল্ট-ইন ডেটাসেট ব্যবহার করুন",
+    "sourceDefault": "উৎস: বিল্ট-ইন ডেটাসেট",
+    "sourceUploaded": "উৎস: আপলোড করা ফাইল"
+  },
+  "shap": {
+    "featureImportance": "ফিচার গুরুত্ব",
+    "plainLanguage": "সহজ ভাষার ব্যাখ্যা",
+    "summaryHeader": "মডেল কী বলছে",
+    "actionHeader": "প্রস্তাবিত পদক্ষেপ"
+  }
+}

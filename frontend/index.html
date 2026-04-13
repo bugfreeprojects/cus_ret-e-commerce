@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; font-src 'self'; base-uri 'self'; form-action 'self';">
+  <meta name="referrer" content="no-referrer">
+  <title>Dual Portal AI Commerce</title>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20260412b">
+</head>
+<body>
+  <section id="authShell" class="auth-shell">
+    <div class="auth-shell__backdrop" aria-hidden="true"></div>
+    <div class="auth-shell__layout">
+      <aside class="auth-panel auth-panel--brand">
+        <p class="auth-eyebrow" data-i18n="auth.brand.eyebrow">Secure dual-portal workspace</p>
+        <h1 data-i18n="auth.brand.title">One login experience for intelligent retail and marketplace operations.</h1>
+        <p class="auth-copy" data-i18n="auth.brand.subtitle">Sign in as a retailer to access forecasting intelligence, or register as a customer to compare sellers and shop inside the same secure application.</p>
+        <div class="auth-stage" aria-hidden="true">
+          <div class="auth-stage__glow"></div>
+          <div class="auth-stage__ring auth-stage__ring--one"></div>
+          <div class="auth-stage__ring auth-stage__ring--two"></div>
+          <div class="auth-stage__card auth-stage__card--retailer">
+            <span class="auth-stage__label" data-i18n="auth.brand.stageRetailer">Retailer Command</span>
+            <strong data-i18n="auth.brand.stageRetailerTitle">Forecast live demand</strong>
+            <small data-i18n="auth.brand.stageRetailerBody">Use AI alerts, SHAP insights, and inventory simulation.</small>
+          </div>
+          <div class="auth-stage__card auth-stage__card--customer">
+            <span class="auth-stage__label" data-i18n="auth.brand.stageCustomer">Customer Mode</span>
+            <strong data-i18n="auth.brand.stageCustomerTitle">Compare sellers instantly</strong>
+            <small data-i18n="auth.brand.stageCustomerBody">One listing, many sellers, faster decisions.</small>
+          </div>
+          <div class="auth-stage__metric auth-stage__metric--one">
+            <span data-i18n="auth.brand.metricOneLabel">Portal routing</span>
+            <strong data-i18n="auth.brand.metricOneValue">Role based</strong>
+          </div>
+          <div class="auth-stage__metric auth-stage__metric--two">
+            <span data-i18n="auth.brand.metricTwoLabel">Session model</span>
+            <strong data-i18n="auth.brand.metricTwoValue">Token verified</strong>
+          </div>
+        </div>
+        <div class="auth-feature-list">
+          <div class="auth-feature-card">
+            <strong data-i18n="auth.brand.featureOneTitle">Role-aware access</strong>
+            <span data-i18n="auth.brand.featureOneBody">Each account lands in the correct portal with customer and retailer journeys separated cleanly.</span>
+          </div>
+          <div class="auth-feature-card">
+            <strong data-i18n="auth.brand.featureTwoTitle">Protected sessions</strong>
+            <span data-i18n="auth.brand.featureTwoBody">Authentication uses Supabase Auth, validated tokens, and session-scoped storage in the browser.</span>
+          </div>
+          <div class="auth-feature-card">
+            <strong data-i18n="auth.brand.featureThreeTitle">Production-minded design</strong>
+            <span data-i18n="auth.brand.featureThreeBody">Registration collects only the fields needed for secure onboarding: full name, email, password, and role.</span>
+          </div>
+        </div>
+      </aside>
+
+      <section class="auth-panel auth-panel--form" aria-label="Authentication">
+        <div class="auth-header">
+          <div>
+            <p class="auth-eyebrow" data-i18n="auth.header.eyebrow">Welcome back</p>
+            <h2 data-i18n="auth.header.title">Access your portal</h2>
+            <p class="auth-header-copy" data-i18n="auth.header.subtitle">Sign in once and land directly in the experience that matches your role.</p>
+          </div>
+          <div class="auth-tab-row" role="tablist" aria-label="Authentication mode">
+            <button id="showLoginBtn" type="button" class="auth-tab active" data-auth-view="login" data-i18n="auth.tabs.login">Log In</button>
+            <button id="showRegisterBtn" type="button" class="auth-tab" data-auth-view="register" data-i18n="auth.tabs.register">Register</button>
+          </div>
+        </div>
+        <div class="auth-role-deck" aria-label="Portal experience selector">
+          <button type="button" class="auth-role-card active" data-auth-role="customer">
+            <span class="auth-role-card__eyebrow" data-i18n="auth.roles.customerEyebrow">Customer portal</span>
+            <strong data-i18n="auth.roles.customerTitle">Marketplace entry</strong>
+            <small data-i18n="auth.roles.customerBody">Browse unified products, compare sellers, and move into checkout faster.</small>
+          </button>
+          <button type="button" class="auth-role-card" data-auth-role="retailer">
+            <span class="auth-role-card__eyebrow" data-i18n="auth.roles.retailerEyebrow">Retailer portal</span>
+            <strong data-i18n="auth.roles.retailerTitle">Forecasting workspace</strong>
+            <small data-i18n="auth.roles.retailerBody">Access forecasts, SHAP explanations, alerts, and inventory intelligence.</small>
+          </button>
+        </div>
+        <div class="auth-trust-ribbon">
+          <span class="auth-trust-pill" data-i18n="auth.form.trustOne">Supabase Auth</span>
+          <span class="auth-trust-pill" data-i18n="auth.form.trustTwo">Role-aware access</span>
+          <span class="auth-trust-pill" data-i18n="auth.form.trustThree">Session-scoped tokens</span>
+        </div>
+
+        <form id="loginForm" class="auth-form" novalidate>
+          <label for="loginEmail" data-i18n="auth.login.email">Email</label>
+          <input id="loginEmail" type="email" autocomplete="email" required>
+
+          <label for="loginPassword" data-i18n="auth.login.password">Password</label>
+          <input id="loginPassword" type="password" autocomplete="current-password" required>
+
+          <button type="submit" class="auth-submit" data-i18n="auth.login.submit">Log In Securely</button>
+          <p class="auth-helper" data-i18n="auth.login.helper">Use the same credentials you created in Supabase Auth. The app will route you to the correct portal automatically.</p>
+        </form>
+
+        <form id="registerForm" class="auth-form hidden" novalidate>
+          <label for="registerName" data-i18n="auth.register.fullName">Full Name</label>
+          <input id="registerName" type="text" autocomplete="name" maxlength="120" required>
+
+          <label for="registerEmail" data-i18n="auth.register.email">Email</label>
+          <input id="registerEmail" type="email" autocomplete="email" required>
+
+          <label for="registerPassword" data-i18n="auth.register.password">Password</label>
+          <input id="registerPassword" type="password" autocomplete="new-password" required>
+
+          <label for="registerConfirmPassword" data-i18n="auth.register.confirmPassword">Confirm Password</label>
+          <input id="registerConfirmPassword" type="password" autocomplete="new-password" required>
+
+          <div class="auth-role-group">
+            <span class="auth-role-label" data-i18n="auth.register.roleLabel">Register as</span>
+            <div class="auth-role-options">
+              <span id="selectedRoleBadge" class="auth-selected-role-badge" data-i18n="auth.roles.customer">Customer</span>
+            </div>
+          </div>
+
+          <button type="submit" class="auth-submit" data-i18n="auth.register.submit">Create Account</button>
+          <p class="auth-helper" data-i18n="auth.register.helper">Retailer accounts open the forecasting workspace. Customer accounts open the marketplace experience.</p>
+        </form>
+
+        <p id="authStatus" class="status-message" aria-live="polite"></p>
+      </section>
+    </div>
+  </section>
+
+  <div id="appShell" class="app-shell hidden">
+    <aside class="sidebar" aria-label="Portal navigation">
+      <div class="brand-block">
+        <h1 data-i18n="app.title">Dual Portal AI Commerce</h1>
+        <p data-i18n="app.subtitle">Retail intelligence workspace</p>
+      </div>
+
+      <nav class="nav" id="retailerNav">
+        <button class="nav-item active" data-target="dashboardOverview" data-i18n="nav.dashboard">Dashboard Overview</button>
+        <button class="nav-item" data-target="forecastStudio" data-i18n="nav.forecastStudio">Forecast Studio</button>
+        <button class="nav-item" data-target="inventoryRiskRadar" data-i18n="nav.inventoryRiskRadar">Inventory Risk Radar</button>
+        <button class="nav-item" data-target="salesPatternLab" data-i18n="nav.salesPatternLab">Sales Pattern Lab</button>
+        <button class="nav-item" data-target="promotionOptimizer" data-i18n="nav.promotionOptimizer">Promotion Optimizer</button>
+        <button class="nav-item" data-target="shapCenter" data-i18n="nav.shapCenter">SHAP Explainability Center</button>
+        <button class="nav-item" data-target="alertCommandCenter" data-i18n="nav.alertCommandCenter">Alert Command Center</button>
+        <button class="nav-item" data-target="automationScheduler" data-i18n="nav.automationScheduler">Automation Scheduler</button>
+        <button class="nav-item" data-target="strategySimulator" data-i18n="nav.strategySimulator">Strategy Simulator</button>
+      </nav>
+
+      <nav class="nav hidden" id="customerNav">
+        <button class="nav-item" data-target="customerHome" data-i18n="customer.nav.home">Home</button>
+        <button class="nav-item" data-target="customerListing" data-i18n="customer.nav.listing">Products</button>
+        <button class="nav-item" data-target="customerDetail" data-i18n="customer.nav.detail">Product Detail</button>
+        <button class="nav-item" data-target="customerCart" data-i18n="customer.nav.cart">Cart</button>
+        <button class="nav-item" data-target="customerCheckout" data-i18n="customer.nav.checkout">Checkout</button>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="portal-switch-group">
+          <label for="portalSelector" data-i18n="portal.label">Portal</label>
+          <select id="portalSelector" aria-label="Portal selector">
+            <option value="retailer" data-i18n="portal.retailer">Retailer Portal</option>
+            <option value="customer" data-i18n="portal.customer">Customer Portal</option>
+          </select>
+        </div>
+
+        <div class="language-switch-group">
+          <label for="languageSelector" data-i18n="language.label">Language</label>
+          <select id="languageSelector" aria-label="Language selector"></select>
+        </div>
+
+        <div class="session-controls">
+          <div id="sessionPill" class="session-pill hidden">
+            <span id="sessionUserName"></span>
+            <small id="sessionUserRole"></small>
+          </div>
+          <button id="logoutBtn" type="button" class="btn-secondary hidden" data-i18n="auth.logout">Sign Out</button>
+        </div>
+      </header>
+
+      <section id="portalNotice" class="portal-notice hidden" aria-live="polite">
+        <h2 data-i18n="portal.customerPendingTitle">Customer portal arrives in Phase 2</h2>
+        <p data-i18n="portal.customerPendingBody">Switch back to Retailer Portal to access forecasting modules.</p>
+      </section>
+
+      <section id="retailerPortal" class="portal-section" aria-label="Retailer workspace">
+        <section id="dashboardOverview" class="page-section active">
+          <h2 data-i18n="page.dashboard.title">Dashboard Overview</h2>
+          <article class="card upload-card">
+            <h3 data-i18n="upload.title">Upload Sales Dataset</h3>
+            <p class="upload-help" data-i18n="upload.description">Upload CSV or Excel to generate live forecasts.</p>
+            <form id="datasetUploadForm" class="upload-form" novalidate>
+              <label for="datasetFile" data-i18n="upload.fileLabel">CSV/XLSX File</label>
+              <input id="datasetFile" name="datasetFile" type="file" accept=".csv,.xlsx,.xls" required>
+
+              <label for="uploadHorizon" data-i18n="upload.horizonLabel">Forecast Horizon (days)</label>
+              <input id="uploadHorizon" name="uploadHorizon" type="number" min="7" max="180" value="30" required>
+
+              <button type="submit" class="btn-primary" data-i18n="upload.button">Generate Forecast</button>
+            </form>
+            <div class="inline-actions">
+              <button id="useDefaultDatasetBtn" type="button" class="btn-secondary" data-i18n="upload.useDefault">Use Built-in Dataset</button>
+              <span id="dataSourceLabel" class="source-chip" data-i18n="upload.sourceDefault">Source: Built-in dataset</span>
+            </div>
+            <p class="upload-help" data-i18n="upload.columnsHint">Expected columns: date, sales, stock, promotion, holiday, product(optional).</p>
+            <p id="uploadStatus" class="status-message" aria-live="polite"></p>
+          </article>
+          <div class="metric-grid" id="metricGrid"></div>
+          <article class="card">
+            <h3 data-i18n="insights.title">Retailer Insights</h3>
+            <ul id="insightsList" class="recommendation-list"></ul>
+          </article>
+          <div class="chart-grid two-col">
+            <article class="card">
+              <h3 data-i18n="charts.actualVsPredicted">Actual vs Predicted Sales</h3>
+              <canvas id="actualVsPredictedChart" role="img" aria-label="Actual and predicted sales line chart"></canvas>
+            </article>
+            <article class="card">
+              <h3 data-i18n="charts.inventoryRisk">Inventory Risk Visualization</h3>
+              <canvas id="inventoryRiskChart" role="img" aria-label="Inventory risk chart"></canvas>
+            </article>
+          </div>
+        </section>
+
+        <section id="forecastStudio" class="page-section">
+          <h2 data-i18n="page.forecastStudio.title">Forecast Studio</h2>
+          <form id="forecastForm" class="control-form" novalidate>
+            <label for="forecastRange" data-i18n="forecast.dateRange">Date Range (days)</label>
+            <input id="forecastRange" name="forecastRange" type="number" min="7" max="180" value="30" required>
+
+            <label class="checkbox-label">
+              <input id="promoToggle" name="promoToggle" type="checkbox">
+              <span data-i18n="forecast.includePromotion">Include Promotion Effect</span>
+            </label>
+
+            <label class="checkbox-label">
+              <input id="holidayToggle" name="holidayToggle" type="checkbox">
+              <span data-i18n="forecast.includeHolidays">Include Holidays</span>
+            </label>
+
+            <button type="submit" class="btn-primary" data-i18n="forecast.update">Update Forecast</button>
+          </form>
+
+          <article class="card">
+            <h3 data-i18n="forecast.updatedPrediction">Updated Prediction</h3>
+            <canvas id="forecastStudioChart" role="img" aria-label="Forecast studio prediction chart"></canvas>
+          </article>
+        </section>
+
+        <section id="inventoryRiskRadar" class="page-section">
+          <h2 data-i18n="page.inventoryRiskRadar.title">Inventory Risk Radar</h2>
+          <div class="chart-grid two-col">
+            <article class="card">
+              <h3 data-i18n="risk.stockVsDemand">Stock vs Predicted Demand</h3>
+              <canvas id="stockVsDemandChart" role="img" aria-label="Stock versus demand chart"></canvas>
+            </article>
+            <article class="card">
+              <h3 data-i18n="risk.alertSummary">Risk Alert Summary</h3>
+              <ul id="riskSummaryList" class="alert-list"></ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="salesPatternLab" class="page-section">
+          <h2 data-i18n="page.salesPatternLab.title">Sales Pattern Lab</h2>
+          <div class="chart-grid two-col">
+            <article class="card">
+              <h3 data-i18n="sales.weekday">Sales by Weekday</h3>
+              <canvas id="weekdaySalesChart" role="img" aria-label="Weekday sales chart"></canvas>
+            </article>
+            <article class="card">
+              <h3 data-i18n="sales.month">Sales by Month</h3>
+              <canvas id="monthSalesChart" role="img" aria-label="Monthly sales chart"></canvas>
+            </article>
+          </div>
+        </section>
+
+        <section id="promotionOptimizer" class="page-section">
+          <h2 data-i18n="page.promotionOptimizer.title">Promotion Optimizer</h2>
+          <article class="card">
+            <h3 data-i18n="promotion.recommendations">Recommendations</h3>
+            <ul id="promotionRecommendations" class="recommendation-list"></ul>
+          </article>
+        </section>
+
+        <section id="shapCenter" class="page-section">
+          <h2 data-i18n="page.shapCenter.title">SHAP Explainability Center</h2>
+          <div class="card-grid two-col">
+            <article class="card">
+              <h3 data-i18n="shap.featureImportance">Feature Importance</h3>
+              <canvas id="shapImportanceChart" role="img" aria-label="Feature importance chart"></canvas>
+            </article>
+            <article class="card">
+              <h3 data-i18n="shap.plainLanguage">Plain-Language Explanation</h3>
+              <p class="upload-help" data-i18n="shap.plainLanguageDesc">How to interpret drivers and what to do next.</p>
+              <h4 data-i18n="shap.summaryHeader">What the model is saying</h4>
+              <ul id="shapSummaryList" class="recommendation-list"></ul>
+              <h4 data-i18n="shap.actionHeader">Recommended actions</h4>
+              <ul id="shapActionList" class="recommendation-list"></ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="alertCommandCenter" class="page-section">
+          <h2 data-i18n="page.alertCenter.title">Alert Command Center</h2>
+          <article class="card">
+            <h3 data-i18n="alerts.current">Current Inventory Alerts</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-i18n="alerts.product">Product</th>
+                    <th data-i18n="alerts.type">Type</th>
+                    <th data-i18n="alerts.severity">Severity</th>
+                    <th data-i18n="alerts.message">Message</th>
+                  </tr>
+                </thead>
+                <tbody id="alertTableBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <section id="automationScheduler" class="page-section">
+          <h2 data-i18n="page.automationScheduler.title">Automation Scheduler</h2>
+          <div class="card-grid two-col">
+            <article class="card">
+              <h3 data-i18n="scheduler.forecastSchedule">Forecast Schedule</h3>
+              <p id="scheduleFrequency"></p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="scheduler.nextRun">Next Run Time</h3>
+              <p id="scheduleNextRun"></p>
+            </article>
+          </div>
+        </section>
+
+        <section id="strategySimulator" class="page-section">
+          <h2 data-i18n="page.strategySimulator.title">Strategy Simulator</h2>
+          <form id="strategyForm" class="control-form" novalidate>
+            <label for="simPromotion" data-i18n="sim.promotionLevel">Promotion Intensity (%)</label>
+            <input id="simPromotion" name="simPromotion" type="number" min="0" max="80" value="10" required>
+
+            <label for="simInventory" data-i18n="sim.inventoryLevel">Inventory Level</label>
+            <input id="simInventory" name="simInventory" type="number" min="1" max="100000" value="1200" required>
+
+            <label for="simSeasonality" data-i18n="sim.seasonality">Seasonality</label>
+            <select id="simSeasonality" name="simSeasonality">
+              <option value="low" data-i18n="sim.seasonalityLow">Low</option>
+              <option value="normal" data-i18n="sim.seasonalityNormal">Normal</option>
+              <option value="peak" data-i18n="sim.seasonalityPeak">Peak</option>
+            </select>
+
+            <button type="submit" class="btn-primary" data-i18n="sim.run">Run Simulation</button>
+          </form>
+
+          <article class="card">
+            <h3 data-i18n="sim.output">Simulation Output</h3>
+            <p id="simResultText"></p>
+            <canvas id="simResultChart" role="img" aria-label="Strategy simulation result chart"></canvas>
+          </article>
+        </section>
+      </section>
+
+      <section id="customerPortal" class="portal-section hidden" aria-label="Customer marketplace">
+        <section id="customerHome" class="page-section">
+          <div class="customer-hero">
+            <div class="customer-hero-copy">
+              <div class="customer-hero-badges">
+                <span class="market-chip" data-i18n="customer.home.compareBadge">Compare sellers</span>
+                <span class="market-chip" data-i18n="customer.home.fastDeliveryBadge">Fast delivery picks</span>
+                <span class="market-chip" data-i18n="customer.home.curatedBadge">Curated deal discovery</span>
+              </div>
+              <p class="eyebrow" data-i18n="customer.home.eyebrow">Smart marketplace</p>
+              <h2 data-i18n="customer.home.title">Find one product, compare every seller, and buy with clarity.</h2>
+              <p class="customer-subtitle" data-i18n="customer.home.subtitle">Search once, compare seller value instantly, and move to checkout faster.</p>
+              <form id="customerSearchForm" class="customer-search" novalidate>
+                <input id="customerSearchInput" type="search" data-i18n-placeholder="customer.home.searchPlaceholder" placeholder="Search for earbuds, shoes, watches..." />
+                <button type="submit" class="btn-customer-primary" data-i18n="customer.home.searchButton">Search</button>
+              </form>
+              <div id="customerHeroStats" class="customer-hero-stats" aria-live="polite"></div>
+            </div>
+            <div class="customer-hero-panel">
+              <h3 data-i18n="customer.home.heroCardTitle">Why this marketplace is different</h3>
+              <ul class="recommendation-list" id="customerHeroHighlights"></ul>
+              <div class="customer-trust-strip">
+                <span class="trust-pill" data-i18n="customer.home.noDuplicates">No duplicate product clutter</span>
+                <span class="trust-pill" data-i18n="customer.home.singleComparison">Single-screen seller comparison</span>
+                <span class="trust-pill" data-i18n="customer.home.decisionSpeed">Faster purchase decisions</span>
+              </div>
+            </div>
+          </div>
+
+          <article class="customer-highlight-card customer-category-card">
+            <div class="customer-section-header">
+              <div>
+                <h3 data-i18n="customer.home.browseByCategory">Browse by Category</h3>
+                <p class="customer-subtitle" data-i18n="customer.home.categorySubtitle">Explore one catalog with grouped products and multiple sellers inside each listing.</p>
+              </div>
+              <div class="customer-filter-chip" id="customerCatalogSummary"></div>
+            </div>
+            <div id="customerCategoryFilters" class="customer-category-row"></div>
+          </article>
+
+          <div class="customer-highlight-grid">
+            <article class="customer-highlight-card">
+              <h3 data-i18n="customer.home.trending">Trending Products</h3>
+              <div id="trendingProductsGrid" class="customer-product-grid compact-grid"></div>
+            </article>
+            <article class="customer-highlight-card">
+              <h3 data-i18n="customer.home.deals">Featured Deals</h3>
+              <div id="featuredDealsGrid" class="customer-product-grid compact-grid"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="customerListing" class="page-section">
+          <div class="customer-section-header">
+            <div>
+              <h2 data-i18n="customer.listing.title">Product Listing</h2>
+              <p class="customer-subtitle" data-i18n="customer.listing.subtitle">Unified listing keeps one product card for all sellers.</p>
+            </div>
+            <div class="customer-filter-chip" id="listingSummary"></div>
+          </div>
+          <div class="customer-market-toolbar">
+            <div id="listingCategoryFilters" class="customer-category-row"></div>
+          </div>
+          <div id="customerListingGrid" class="customer-product-grid"></div>
+        </section>
+
+        <section id="customerDetail" class="page-section">
+          <div class="customer-section-header">
+            <div>
+              <h2 data-i18n="customer.detail.title">Product Detail</h2>
+              <p class="customer-subtitle" data-i18n="customer.detail.subtitle">Compare sellers, then choose the one that fits your priority.</p>
+            </div>
+          </div>
+
+          <div class="customer-detail-layout">
+            <article class="customer-detail-hero">
+              <div class="product-art" id="detailProductArt"></div>
+              <div class="customer-detail-copy">
+                <p class="eyebrow" id="detailProductCategory"></p>
+                <h3 id="detailProductName"></h3>
+                <p id="detailProductDescription" class="customer-subtitle"></p>
+                <div class="detail-meta-row">
+                  <span class="customer-filter-chip" id="detailSellerCount"></span>
+                  <span class="customer-filter-chip" id="detailPriceRange"></span>
+                </div>
+                <div id="detailHighlights" class="detail-meta-row"></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="customer.detail.recommendationTitle">AI Seller Recommendation</h3>
+              <div id="sellerRecommendationPanel" class="recommendation-panel"></div>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="customer.detail.sellerTable">Seller Comparison</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th data-i18n="customer.detail.columns.seller">Seller Name</th>
+                      <th data-i18n="customer.detail.columns.price">Price</th>
+                      <th data-i18n="customer.detail.columns.delivery">Delivery Time</th>
+                      <th data-i18n="customer.detail.columns.rating">Rating</th>
+                      <th data-i18n="customer.detail.columns.stock">Stock</th>
+                      <th data-i18n="customer.detail.columns.action">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="sellerTableBody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="customerCart" class="page-section">
+          <div class="customer-section-header">
+            <div>
+              <h2 data-i18n="customer.cart.title">Cart</h2>
+              <p class="customer-subtitle" data-i18n="customer.cart.subtitle">Update quantities, remove items, and review totals before checkout.</p>
+            </div>
+          </div>
+          <div class="customer-two-col">
+            <article class="card">
+              <div id="cartItemsList" class="cart-items-list"></div>
+            </article>
+            <article class="card cart-summary-card">
+              <h3 data-i18n="customer.cart.summary">Order Summary</h3>
+              <div class="summary-line"><span data-i18n="customer.cart.items">Items</span><strong id="cartItemsCount"></strong></div>
+              <div class="summary-line"><span data-i18n="customer.cart.subtotal">Subtotal</span><strong id="cartSubtotal"></strong></div>
+              <div class="summary-line"><span data-i18n="customer.cart.shipping">Shipping</span><strong id="cartShipping"></strong></div>
+              <div class="summary-line total-line"><span data-i18n="customer.cart.total">Total</span><strong id="cartTotal"></strong></div>
+              <p class="customer-subtitle customer-note" data-i18n="customer.cart.secureNote">Seller-level pricing stays visible in the cart so customers keep their comparison context until checkout.</p>
+              <button id="goToCheckoutBtn" type="button" class="btn-customer-primary" data-i18n="customer.cart.checkout">Continue to Checkout</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="customerCheckout" class="page-section">
+          <div class="customer-section-header">
+            <div>
+              <h2 data-i18n="customer.checkout.title">Checkout</h2>
+              <p class="customer-subtitle" data-i18n="customer.checkout.subtitle">Review your order and enter delivery information.</p>
+            </div>
+          </div>
+          <div class="customer-two-col">
+            <article class="card">
+              <h3 data-i18n="customer.checkout.addressTitle">Delivery Address</h3>
+              <form id="checkoutForm" class="checkout-form" novalidate>
+                <label for="checkoutName" data-i18n="customer.checkout.name">Full Name</label>
+                <input id="checkoutName" type="text" required />
+
+                <label for="checkoutEmail" data-i18n="customer.checkout.email">Email</label>
+                <input id="checkoutEmail" type="email" required />
+
+                <label for="checkoutAddress" data-i18n="customer.checkout.address">Address</label>
+                <textarea id="checkoutAddress" rows="4" required></textarea>
+
+                <label for="checkoutCity" data-i18n="customer.checkout.city">City</label>
+                <input id="checkoutCity" type="text" required />
+
+                <label for="checkoutPostal" data-i18n="customer.checkout.postalCode">Postal Code</label>
+                <input id="checkoutPostal" type="text" required />
+
+                <button type="submit" class="btn-customer-primary" data-i18n="customer.checkout.paymentButton">Proceed to Payment</button>
+              </form>
+              <p id="checkoutStatus" class="status-message" aria-live="polite"></p>
+            </article>
+            <article class="card cart-summary-card">
+              <h3 data-i18n="customer.checkout.orderSummary">Order Summary</h3>
+              <div class="customer-trust-strip customer-checkout-strip">
+                <span class="trust-pill" data-i18n="customer.checkout.secureCheckout">Checkout-ready flow</span>
+                <span class="trust-pill" data-i18n="customer.checkout.deliveryAware">Delivery-aware seller selection</span>
+              </div>
+              <div id="checkoutSummaryList" class="checkout-summary-list"></div>
+              <div class="summary-line total-line"><span data-i18n="customer.cart.total">Total</span><strong id="checkoutTotal"></strong></div>
+              <p class="upload-help" data-i18n="customer.checkout.paymentNote">Secure payment integration is being connected to the backend checkout flow.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <script type="module" src="/assets/js/app.js?v=20260412b"></script>
+</body>
+</html>
